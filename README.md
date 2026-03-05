@@ -4,6 +4,9 @@
 
 Interactive React + TypeScript app for designing custom golf ball marker artwork and exporting print or CNC friendly output.
 
+## Product Preview
+![Golf Marker Designer Screenshot](assets/screenshot.png)
+
 ## Highlights
 - Live circular marker preview with editable top, center, and bottom text.
 - Adjustable marker diameter, font size, and border style.
